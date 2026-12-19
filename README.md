@@ -1,6 +1,6 @@
 # ✈️ Airline Maintenance Copilot
 
-**Live demo:** https://....streamlit.app
+**Live demo:** https://maintenance-copilot-ai-ml.streamlit.app/
 
 When an aircraft is grounded, every hour costs an airline USD 10,000+. The fix is often already written in a past report that nobody has time to search. This copilot takes a mechanic's fault description and, in about a second:
 
